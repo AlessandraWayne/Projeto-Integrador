@@ -9,6 +9,7 @@ Site de Apoio a compreensão visual do Projeto: https://auralynstudies.neocities
 - Marina Suellen
 
 * - Funcionalidades do CRUD de catálogos:
+
 [1] - Listar/Consultar os gibis
 
 [2] - Criar/Cadastrar novos gibis
