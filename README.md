@@ -10,6 +10,8 @@ Site do Roteiro de apresentação: https://auralynstudies.neocities.org/apresent
 - Kaillany Feitosa
 - Marina Suellen
 
+---
+
 ## Funcionalidades do CRUD de catálogos:
 
 [1] - Listar/Consultar os gibis
